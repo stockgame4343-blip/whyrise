@@ -7,14 +7,20 @@
       "date": "20261127",
       "change_rate": 25.4,
       "close_price": 23650.0,
-      "trading_volume": 3084668,
-      "trading_value": 72952398200,
+      "trading_volume": 3084687,
+      "trading_value": 72952847550,
       "rise_reason": "美 MIT와 제조 피지컬 AI 공동개발",
-      "reason_confidence": "high",
-      "reason_source": "llm",
+      "reason_confidence": "mid",
+      "reason_source": "stockrise",
       "reason_status": "filled",
       "theme_tag": "로봇(산업용/협동로봇 등)",
       "news": [
+        {
+          "title": "[AI 클로즈업] 피지컬AI 상장사 5곳 모두 적자…클로봇, 매출 두 배에...",
+          "link": "https://n.news.naver.com/mnews/article/138/0002249244",
+          "source": "디지털데일리",
+          "date": "2026.11.19"
+        },
         {
           "title": "돌발상황도 AI가 스스로 복구…클로봇, 美 MIT와 ‘제조 피지컬 AI’ 공...",
           "link": "https://n.news.naver.com/mnews/article/020/0003765789",
@@ -26,12 +32,6 @@
           "link": "https://n.news.naver.com/mnews/article/243/0000106389",
           "source": "이코노미스트",
           "date": "2026.11.27"
-        },
-        {
-          "title": "[AI 클로즈업] 피지컬AI 상장사 5곳 모두 적자…클로봇, 매출 두 배에...",
-          "link": "https://n.news.naver.com/mnews/article/138/0002249244",
-          "source": "디지털데일리",
-          "date": "2026.11.19"
         },
         {
           "title": "클로봇, '스팟' 사업 매출 100억 돌파 눈앞…산업 현장 공략 확대",
@@ -62,13 +62,8 @@
       "is_52w_high": false,
       "source": "stockrise",
       "reason_origin": "news",
+      "reason_kind": "catalyst",
       "reason_evidence": [
-        {
-          "title": "돌발상황도 AI가 스스로 복구…클로봇, 美 MIT와 ‘제조 피지컬 AI’ 공...",
-          "link": "https://n.news.naver.com/mnews/article/020/0003765789",
-          "source": "동아일보",
-          "date": "2026.11.27"
-        },
         {
           "title": "클로봇, 美 MIT와 제조 ‘피지컬 AI’ 공동개발…117억원 규모 국제 R&...",
           "link": "https://n.news.naver.com/mnews/article/243/0000106389",
@@ -118,8 +113,6 @@
       "is_52w_high": false,
       "source": "estimated",
       "reason_previous": "로봇(산업용/협동로봇 등) 테마 강세",
-      "reason_source_previous": "theme",
-      "reason_kind": "sector",
       "reason_evidence": [
         {
           "title": "[기업이슈] 휴림로봇 상한가…피지컬 AI 확산에 로봇주 '들썩'",
@@ -127,7 +120,9 @@
           "source": "SBS Biz",
           "date": "2026-11-24"
         }
-      ]
+      ],
+      "reason_kind": "sector",
+      "reason_source_previous": "theme"
     },
     {
       "date": "20260814",
@@ -753,5 +748,5 @@
     "count_recent": 2,
     "avg_rate": 14.82
   },
-  "built_at": "2026-11-27T20:23:24"
+  "built_at": "2026-11-29T11:14:59"
 }
