@@ -4,6 +4,57 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261130",
+      "change_rate": 10.07,
+      "close_price": 21200.0,
+      "trading_volume": 554182,
+      "trading_value": 11748658400,
+      "rise_reason": "로봇주 동반 강세",
+      "reason_confidence": "low",
+      "reason_source": "stockrise",
+      "reason_status": "filled",
+      "theme_tag": "로봇(산업용/협동로봇 등)",
+      "news": [
+        {
+          "title": "인탑스 上·삼현 9% 급등…로봇주 동반 강세",
+          "link": "https://n.news.naver.com/mnews/article/015/0005359748",
+          "source": "한국경제",
+          "date": "2026.11.30"
+        },
+        {
+          "title": "벌써 CES에 들썩…삼성 휴머노이드 소식에 로봇주 질주",
+          "link": "https://n.news.naver.com/mnews/article/003/0014348913",
+          "source": "뉴시스",
+          "date": "2026.11.27"
+        },
+        {
+          "title": "장 열리자 30% '불기둥'…검은 월요일 속 상한가 '이 종목' 정체는[특...",
+          "link": "https://n.news.naver.com/mnews/article/018/0006414033",
+          "source": "이데일리",
+          "date": "2026.11.23"
+        },
+        {
+          "title": "선방하는 코스닥… ‘AI 악재’ 피해 로봇·화장품·여행·바이오 향했...",
+          "link": "https://n.news.naver.com/mnews/article/011/0004685015",
+          "source": "서울경제",
+          "date": "2026.11.23"
+        }
+      ],
+      "sector": "기계",
+      "is_52w_high": false,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_kind": "sector",
+      "reason_evidence": [
+        {
+          "title": "인탑스 上·삼현 9% 급등…로봇주 동반 강세",
+          "link": "https://n.news.naver.com/mnews/article/015/0005359748",
+          "source": "한국경제",
+          "date": "2026.11.30"
+        }
+      ]
+    },
+    {
       "date": "20261124",
       "change_rate": 12.09,
       "close_price": 16500.0,
@@ -13,7 +64,7 @@
       "reason_confidence": "low",
       "reason_source": "news_extract",
       "reason_status": "filled",
-      "theme_tag": "전기차",
+      "theme_tag": "로봇(산업용/협동로봇 등)",
       "news": [
         {
           "title": "장 열리자 30% '불기둥'…검은 월요일 속 상한가 '이 종목' 정체는[특...",
@@ -51,7 +102,7 @@
       "reason_confidence": "mid",
       "reason_source": "llm",
       "reason_status": "filled",
-      "theme_tag": "전기차",
+      "theme_tag": "로봇(산업용/협동로봇 등)",
       "news": [
         {
           "title": "하이젠알앤엠, 고출력 액추에이터로 조선·중공업 로봇 시장 공략",
@@ -80,18 +131,15 @@
       "close_price": 24350.0,
       "trading_volume": 119517,
       "trading_value": 2910238950,
-      "rise_reason": "전기차 테마 4종목 동반 상승",
+      "rise_reason": "로봇(산업용/협동로봇 등) 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "전기차",
+      "theme_tag": "로봇(산업용/협동로봇 등)",
       "news": [],
       "sector": "기계",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "전기차 테마 강세",
-      "reason_kind": "theme",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20261006",
@@ -954,12 +1002,12 @@
     }
   ],
   "stats": {
-    "count_10": 15,
+    "count_10": 16,
     "count_15": 5,
     "count_20": 1,
     "count_limit": 0,
-    "count_recent": 2,
-    "avg_rate": 14.37
+    "count_recent": 3,
+    "avg_rate": 14.1
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T16:26:49"
 }

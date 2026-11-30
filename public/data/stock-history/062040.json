@@ -4,23 +4,39 @@
   "market": "KOSPI",
   "events": [
     {
+      "date": "20261130",
+      "change_rate": 11.15,
+      "close_price": 114600.0,
+      "trading_volume": 218001,
+      "trading_value": 24982914600,
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
+      "theme_tag": "",
+      "news": [],
+      "sector": "",
+      "is_52w_high": false,
+      "source": "estimated",
+      "reason_previous": "시장 관심 증가",
+      "reason_source_previous": "estimated",
+      "reason_kind": "none"
+    },
+    {
       "date": "20261102",
       "change_rate": 10.08,
       "close_price": 157300.0,
       "trading_volume": 225621,
       "trading_value": 35490183300,
-      "rise_reason": "",
+      "rise_reason": "시장 관심 증가",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
-      "reason_status": "missing",
+      "reason_source": "estimated",
+      "reason_status": "filled",
       "theme_tag": "전력설비",
       "news": [],
       "sector": "전기장비",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "전력설비 테마 강세",
-      "reason_kind": "none",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20260827",
@@ -725,12 +741,12 @@
     }
   ],
   "stats": {
-    "count_10": 14,
+    "count_10": 15,
     "count_15": 4,
     "count_20": 2,
     "count_limit": 0,
-    "count_recent": 1,
-    "avg_rate": 14.02
+    "count_recent": 2,
+    "avg_rate": 13.83
   },
-  "built_at": "2026-11-29T11:14:58"
+  "built_at": "2026-11-30T16:27:12"
 }

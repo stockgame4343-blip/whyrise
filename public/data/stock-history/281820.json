@@ -4,17 +4,60 @@
   "market": "KOSPI",
   "events": [
     {
+      "date": "20261130",
+      "change_rate": 10.5,
+      "close_price": 92600.0,
+      "trading_volume": 317372,
+      "trading_value": 29388647200,
+      "rise_reason": "반도체 장비 테마 5종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "stockrise",
+      "reason_status": "filled",
+      "theme_tag": "반도체 장비",
+      "news": [
+        {
+          "title": "반도체 ETF 20%대 하락…소부장도 21% 빠져",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491088",
+          "source": "전자신문",
+          "date": "2026.11.30"
+        },
+        {
+          "title": "“믿어요 젠슨 황” 상위 1% 투자자들, 반도체주 급락에 삼전·하닉 담...",
+          "link": "https://n.news.naver.com/mnews/article/011/0004685975",
+          "source": "서울경제",
+          "date": "2026.11.25"
+        },
+        {
+          "title": "젠슨 황 복귀에 반도체 관련주 줄줄이 급등…삼전·닉스, 7~8% ‘쑥’",
+          "link": "https://n.news.naver.com/mnews/article/009/0005768013",
+          "source": "매일경제",
+          "date": "2026.11.24"
+        }
+      ],
+      "sector": "반도체와반도체장비",
+      "is_52w_high": false,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_kind": "theme"
+    },
+    {
       "date": "20261127",
       "change_rate": 11.58,
       "close_price": 83800.0,
       "trading_volume": 315546,
       "trading_value": 26442754800,
-      "rise_reason": "반도체 관련주 동반 강세",
+      "rise_reason": "반도체 장비 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "HBM(고대역폭메모리)",
+      "theme_tag": "반도체 장비",
       "news": [
+        {
+          "title": "반도체 ETF 20%대 하락…소부장도 21% 빠져",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491088",
+          "source": "전자신문",
+          "date": "2026-11-30"
+        },
         {
           "title": "“믿어요 젠슨 황” 상위 1% 투자자들, 반도체주 급락에 삼전·하닉 담...",
           "link": "https://n.news.naver.com/mnews/article/011/0004685975",
@@ -30,18 +73,7 @@
       ],
       "sector": "반도체와반도체장비",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "HBM(고대역폭메모리) 테마 강세",
-      "reason_evidence": [
-        {
-          "title": "젠슨 황 복귀에 반도체 관련주 줄줄이 급등…삼전·닉스, 7~8% ‘쑥’",
-          "link": "https://n.news.naver.com/mnews/article/009/0005768013",
-          "source": "매일경제",
-          "date": "2026-11-24"
-        }
-      ],
-      "reason_kind": "sector",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20261111",
@@ -53,7 +85,7 @@
       "reason_confidence": "mid",
       "reason_source": "llm",
       "reason_status": "filled",
-      "theme_tag": "HBM(고대역폭메모리)",
+      "theme_tag": "반도체 장비",
       "news": [
         {
           "title": "기업 공시 [11월 10일]",
@@ -92,7 +124,7 @@
       "reason_confidence": "mid",
       "reason_source": "llm",
       "reason_status": "filled",
-      "theme_tag": "HBM(고대역폭메모리)",
+      "theme_tag": "반도체 장비",
       "news": [
         {
           "title": "기업 공시 [11월 10일]",
@@ -1182,12 +1214,12 @@
     }
   ],
   "stats": {
-    "count_10": 19,
+    "count_10": 20,
     "count_15": 8,
     "count_20": 2,
     "count_limit": 0,
-    "count_recent": 3,
-    "avg_rate": 15.03
+    "count_recent": 4,
+    "avg_rate": 14.8
   },
-  "built_at": "2026-11-30T13:14:56"
+  "built_at": "2026-11-30T16:26:48"
 }

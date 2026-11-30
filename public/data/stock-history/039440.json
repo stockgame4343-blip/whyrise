@@ -4,16 +4,41 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261130",
+      "change_rate": 13.28,
+      "close_price": 22100.0,
+      "trading_volume": 171585,
+      "trading_value": 3792028500,
+      "rise_reason": "HBM 테마 3종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "stockrise",
+      "reason_status": "filled",
+      "theme_tag": "HBM(고대역폭메모리)",
+      "news": [
+        {
+          "title": "\"젠슨 황이 돌아왔다\"…반도체 소부장 동반 상승",
+          "link": "https://n.news.naver.com/mnews/article/008/0005445382",
+          "source": "머니투데이",
+          "date": "2026.11.24"
+        }
+      ],
+      "sector": "반도체와반도체장비",
+      "is_52w_high": false,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_kind": "theme"
+    },
+    {
       "date": "20261111",
       "change_rate": 21.97,
       "close_price": 24150.0,
       "trading_volume": 306326,
       "trading_value": 7397772900,
-      "rise_reason": "내년 반도체 신규 팹 투자 수혜, 영업익 205%↑전망",
-      "reason_confidence": "mid",
-      "reason_source": "llm",
+      "rise_reason": "HBM(고대역폭메모리) 테마 강세",
+      "reason_confidence": "low",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "전력반도체",
+      "theme_tag": "HBM(고대역폭메모리)",
       "news": [
         {
           "title": "에스티아이, 내년 반도체 신규 팹 투자 수혜…영업익 205% 증가 전망-키...",
@@ -24,17 +49,7 @@
       ],
       "sector": "반도체와반도체장비",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "전력반도체 테마 강세",
-      "reason_evidence": [
-        {
-          "title": "에스티아이, 내년 반도체 신규 팹 투자 수혜…영업익 205% 증가 전망-키...",
-          "link": "https://n.news.naver.com/mnews/article/018/0006407892",
-          "source": "이데일리",
-          "date": "2026-11-11"
-        }
-      ],
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20261110",
@@ -42,11 +57,11 @@
       "close_price": 19800.0,
       "trading_volume": 112693,
       "trading_value": 2231321400,
-      "rise_reason": "반도체주 동반 강세",
+      "rise_reason": "HBM(고대역폭메모리) 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "전력반도체",
+      "theme_tag": "HBM(고대역폭메모리)",
       "news": [
         {
           "title": "에스티아이, 내년 반도체 신규 팹 투자 수혜…영업익 205% 증가 전망-키...",
@@ -57,18 +72,7 @@
       ],
       "sector": "반도체와반도체장비",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "전력반도체 테마 강세",
-      "reason_evidence": [
-        {
-          "title": "[특징주] 美 반도체주 급등에 기판株 동반 강세…코리아써키트 9%↑",
-          "link": "https://n.news.naver.com/mnews/article/366/0001203675",
-          "source": "조선비즈",
-          "date": "2026-11-10"
-        }
-      ],
-      "reason_kind": "sector",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20261028",
@@ -76,18 +80,15 @@
       "close_price": 28500.0,
       "trading_volume": 210618,
       "trading_value": 6002613000,
-      "rise_reason": "반도체주 15종목 동반 상승",
+      "rise_reason": "HBM(고대역폭메모리) 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "전력반도체",
+      "theme_tag": "HBM(고대역폭메모리)",
       "news": [],
       "sector": "반도체와반도체장비",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "전력반도체 테마 강세",
-      "reason_kind": "sector",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20261016",
@@ -749,12 +750,12 @@
     }
   ],
   "stats": {
-    "count_10": 14,
+    "count_10": 15,
     "count_15": 5,
     "count_20": 2,
     "count_limit": 0,
-    "count_recent": 2,
-    "avg_rate": 14.68
+    "count_recent": 3,
+    "avg_rate": 14.58
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T16:26:49"
 }

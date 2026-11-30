@@ -4,16 +4,77 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261130",
+      "change_rate": 29.81,
+      "close_price": 18550.0,
+      "trading_volume": 12295551,
+      "trading_value": 228082471050,
+      "rise_reason": "양자암호 테마 10종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "stockrise",
+      "reason_status": "filled",
+      "theme_tag": "양자암호/양자컴퓨팅",
+      "news": [
+        {
+          "title": "EU 양자내성암호 의무화 추진에…아이씨티케이 '上' [종목+]",
+          "link": "https://n.news.naver.com/mnews/article/015/0005359757",
+          "source": "한국경제",
+          "date": "2026.11.30"
+        },
+        {
+          "title": "‘5개월만에 269% 폭등’ 사고 터질 때마다 들썩이더니…증권가도 주...",
+          "link": "https://n.news.naver.com/mnews/article/011/0004686854",
+          "source": "서울경제",
+          "date": "2026.11.27"
+        },
+        {
+          "title": "잇단 해킹에 보안주 고공행진…안랩 52주 신고가[핫종목]",
+          "link": "https://n.news.naver.com/mnews/article/421/0009313638",
+          "source": "뉴스1",
+          "date": "2026.11.27"
+        },
+        {
+          "title": "끊이지 않는 해킹 소식…보안주 강세",
+          "link": "https://n.news.naver.com/mnews/article/008/0005447275",
+          "source": "머니투데이",
+          "date": "2026.11.27"
+        },
+        {
+          "title": "안랩 4%·파수AI 6%대↑…美 정보기관 해킹에 보안주 이틀째 강세",
+          "link": "https://n.news.naver.com/mnews/article/003/0014346332",
+          "source": "뉴시스",
+          "date": "2026.11.26"
+        },
+        {
+          "title": "잇달은 해킹이 영향?...정보보호 상장사 32곳 3분기 매출합 20%↑",
+          "link": "https://n.news.naver.com/mnews/article/092/0002446757",
+          "source": "지디넷코리아",
+          "date": "2026.11.24"
+        },
+        {
+          "title": "금보원 이어 한국거래소도 해킹…국내 보안주 연이어 강세",
+          "link": "https://n.news.naver.com/mnews/article/138/0002250379",
+          "source": "디지털데일리",
+          "date": "2026-11-30"
+        }
+      ],
+      "sector": "소프트웨어",
+      "is_52w_high": false,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_kind": "theme"
+    },
+    {
       "date": "20261028",
       "change_rate": 14.52,
       "close_price": 17670.0,
       "trading_volume": 6722497,
       "trading_value": 118786521990,
-      "rise_reason": "금융권 해킹 사태로 보안주 수혜",
-      "reason_confidence": "mid",
-      "reason_source": "llm",
+      "rise_reason": "양자암호/양자컴퓨팅 테마 강세",
+      "reason_confidence": "low",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "보안주(정보)",
+      "theme_tag": "양자암호/양자컴퓨팅",
       "news": [
         {
           "title": "증권사에서 코인거래소까지 다 뚫렸다…보안주 동반 급등",
@@ -48,23 +109,7 @@
       ],
       "sector": "소프트웨어",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "보안주(정보) 테마 강세",
-      "reason_evidence": [
-        {
-          "title": "증권사에서 코인거래소까지 다 뚫렸다…보안주 동반 급등",
-          "link": "https://n.news.naver.com/mnews/article/008/0005433105",
-          "source": "머니투데이",
-          "date": "2026-10-28"
-        },
-        {
-          "title": "연이은 해킹에 보안주 급등…안랩·지니언스·엑스게이트 웃었다",
-          "link": "https://n.news.naver.com/mnews/article/138/0002246379",
-          "source": "디지털데일리",
-          "date": "2026-10-28"
-        }
-      ],
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20261016",
@@ -72,18 +117,15 @@
       "close_price": 16400.0,
       "trading_volume": 2041348,
       "trading_value": 33478107200,
-      "rise_reason": "",
+      "rise_reason": "양자암호/양자컴퓨팅 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
-      "reason_status": "missing",
-      "theme_tag": "보안주(정보)",
+      "reason_source": "theme",
+      "reason_status": "filled",
+      "theme_tag": "양자암호/양자컴퓨팅",
       "news": [],
       "sector": "소프트웨어",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "보안주(정보) 테마 강세",
-      "reason_kind": "none",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20260911",
@@ -1358,12 +1400,12 @@
     }
   ],
   "stats": {
-    "count_10": 20,
-    "count_15": 11,
-    "count_20": 9,
+    "count_10": 21,
+    "count_15": 12,
+    "count_20": 10,
     "count_limit": 5,
-    "count_recent": 0,
-    "avg_rate": 19.33
+    "count_recent": 1,
+    "avg_rate": 19.83
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T16:26:49"
 }
