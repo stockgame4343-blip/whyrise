@@ -9,10 +9,10 @@
       "close_price": 4870.0,
       "trading_volume": 217405,
       "trading_value": 1058762350,
-      "rise_reason": "비료 테마 강세",
+      "rise_reason": "",
       "reason_confidence": "low",
-      "reason_source": "theme",
-      "reason_status": "filled",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "비료",
       "news": [
         {
@@ -24,7 +24,10 @@
       ],
       "sector": "자동차부품",
       "is_52w_high": null,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "비료 테마 강세",
+      "reason_source_previous": "theme",
+      "reason_kind": "none"
     },
     {
       "date": "20261110",
@@ -261,5 +264,5 @@
     "count_recent": 3,
     "avg_rate": 19.75
   },
-  "built_at": "2026-11-29T11:14:58"
+  "built_at": "2026-11-30T13:14:56"
 }

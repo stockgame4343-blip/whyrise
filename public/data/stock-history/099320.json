@@ -9,9 +9,9 @@
       "close_price": 82100.0,
       "trading_volume": 163913,
       "trading_value": 13457257300,
-      "rise_reason": "우주항공산업(누리호/인공위성 등) 테마 강세",
+      "rise_reason": "방산주 동반 강세",
       "reason_confidence": "low",
-      "reason_source": "theme",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "우주항공산업(누리호/인공위성 등)",
       "news": [
@@ -36,7 +36,18 @@
       ],
       "sector": "우주항공과국방",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "우주항공산업(누리호/인공위성 등) 테마 강세",
+      "reason_source_previous": "theme",
+      "reason_kind": "sector",
+      "reason_evidence": [
+        {
+          "title": "중동 긴장 고조에 방산주 강세…한화시스템 10% 급등",
+          "link": "https://n.news.naver.com/mnews/article/015/0005358935",
+          "source": "한국경제",
+          "date": "2026-11-27"
+        }
+      ]
     },
     {
       "date": "20261126",
@@ -44,9 +55,9 @@
       "close_price": 73500.0,
       "trading_volume": 144158,
       "trading_value": 10595613000,
-      "rise_reason": "우주항공산업(누리호/인공위성 등) 테마 강세",
+      "rise_reason": "우주항공산업 테마 7종목 동반 상승",
       "reason_confidence": "low",
-      "reason_source": "theme",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "우주항공산업(누리호/인공위성 등)",
       "news": [
@@ -71,7 +82,10 @@
       ],
       "sector": "우주항공과국방",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "우주항공산업(누리호/인공위성 등) 테마 강세",
+      "reason_source_previous": "theme",
+      "reason_kind": "theme"
     },
     {
       "date": "20261111",
@@ -682,5 +696,5 @@
     "count_recent": 3,
     "avg_rate": 13.81
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T13:14:56"
 }

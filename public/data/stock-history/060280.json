@@ -9,9 +9,9 @@
       "close_price": 7460.0,
       "trading_volume": 416118,
       "trading_value": 3104240280,
-      "rise_reason": "바이오",
-      "reason_confidence": "mid",
-      "reason_source": "news",
+      "rise_reason": "관련 보도: 인공관절 수술로봇 유럽 첫 판매…이탈리아 시장 뚫었다",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "지능형로봇/인공지능(AI)",
       "news": [
@@ -36,7 +36,18 @@
       ],
       "sector": "건강관리장비와용품",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "바이오",
+      "reason_source_previous": "news",
+      "reason_kind": "related",
+      "reason_evidence": [
+        {
+          "title": "큐렉소, 인공관절 수술로봇 유럽 첫 판매…'이탈리아 시장 뚫었다'",
+          "link": "https://n.news.naver.com/mnews/article/018/0006415423",
+          "source": "이데일리",
+          "date": "2026-11-25"
+        }
+      ]
     },
     {
       "date": "20260731",
@@ -238,5 +249,5 @@
     "count_recent": 1,
     "avg_rate": 12.87
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T13:14:56"
 }

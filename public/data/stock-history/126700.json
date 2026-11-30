@@ -9,9 +9,9 @@
       "close_price": 7800.0,
       "trading_volume": 45585,
       "trading_value": 355563000,
-      "rise_reason": "AI/반도체 테마",
-      "reason_confidence": "mid",
-      "reason_source": "news",
+      "rise_reason": "관련 보도: 박상엽·이진태 각자 대표이사 체제로 전환",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "아이폰",
       "news": [
@@ -42,7 +42,18 @@
       ],
       "sector": "핸드셋",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "AI/반도체 테마",
+      "reason_source_previous": "news",
+      "reason_kind": "related",
+      "reason_evidence": [
+        {
+          "title": "하이비젼시스템, 박상엽·이진태 각자 대표이사 체제로 전환",
+          "link": "https://n.news.naver.com/mnews/article/030/0003490797",
+          "source": "전자신문",
+          "date": "2026-11-27"
+        }
+      ]
     },
     {
       "date": "20260731",
@@ -156,5 +167,5 @@
     "count_recent": 1,
     "avg_rate": 12.26
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T13:14:56"
 }

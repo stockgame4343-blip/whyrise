@@ -9,9 +9,9 @@
       "close_price": 29300.0,
       "trading_volume": 500014,
       "trading_value": 14650410200,
-      "rise_reason": "대형 수주",
-      "reason_confidence": "high",
-      "reason_source": "news",
+      "rise_reason": "204억 규모 기업용 SSD 컨트롤러 공급계약 체결",
+      "reason_confidence": "mid",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "CXL(컴퓨트익스프레스링크)",
       "news": [
@@ -54,7 +54,18 @@
       ],
       "sector": "반도체와반도체장비",
       "is_52w_high": null,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "대형 수주",
+      "reason_source_previous": "news",
+      "reason_kind": "catalyst",
+      "reason_evidence": [
+        {
+          "title": "파두, 204억 규모 기업용 SSD 컨트롤러 공급계약 체결",
+          "link": "https://n.news.naver.com/mnews/article/018/0006416070",
+          "source": "이데일리",
+          "date": "2026-11-26"
+        }
+      ]
     },
     {
       "date": "20260923",
@@ -819,5 +830,5 @@
     "count_recent": 1,
     "avg_rate": 17.83
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T13:14:56"
 }

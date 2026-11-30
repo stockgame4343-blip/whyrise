@@ -9,9 +9,9 @@
       "close_price": 13860.0,
       "trading_volume": 147365,
       "trading_value": 2042478900,
-      "rise_reason": "제약업체 테마 강세",
+      "rise_reason": "관련 보도: CPS 발행 7개월 만에 전환가 하한…주가 부진 후폭풍",
       "reason_confidence": "low",
-      "reason_source": "theme",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "제약업체",
       "news": [
@@ -24,7 +24,18 @@
       ],
       "sector": "제약",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "제약업체 테마 강세",
+      "reason_source_previous": "theme",
+      "reason_kind": "related",
+      "reason_evidence": [
+        {
+          "title": "셀비온, CPS 발행 7개월 만에 전환가 하한…주가 부진 후폭풍",
+          "link": "https://n.news.naver.com/mnews/article/293/0000093740",
+          "source": "블로터",
+          "date": "2026-11-24"
+        }
+      ]
     },
     {
       "date": "20260731",
@@ -323,5 +334,5 @@
     "count_recent": 1,
     "avg_rate": 15.92
   },
-  "built_at": "2026-11-29T11:14:59"
+  "built_at": "2026-11-30T13:14:56"
 }
