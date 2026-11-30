@@ -5,26 +5,40 @@
   "events": [
     {
       "date": "20261130",
-      "change_rate": 18.52,
-      "close_price": 7360.0,
-      "trading_volume": 745469,
-      "trading_value": 5486651840,
-      "rise_reason": "스마트홈(홈네트워크) 테마 강세",
+      "change_rate": 19.48,
+      "close_price": 7420.0,
+      "trading_volume": 1192531,
+      "trading_value": 8848580020,
+      "rise_reason": "건설주 3종목 동반 상승",
       "reason_confidence": "low",
-      "reason_source": "theme",
+      "reason_source": "stockrise",
       "reason_status": "filled",
-      "theme_tag": "스마트홈(홈네트워크)",
+      "theme_tag": "데이터센터",
       "news": [
         {
           "title": "두산 EFC 선매입…GS건설 PF 출구 가시화",
           "link": "https://n.news.naver.com/mnews/article/293/0000093984",
           "source": "블로터",
-          "date": "2026-11-29"
+          "date": "2026.11.29"
+        },
+        {
+          "title": "美 전력망 비용 부담 우려에 AI데이터센터株 '와르르'…삼성SDS 16%↓",
+          "link": "https://n.news.naver.com/mnews/article/003/0014339004",
+          "source": "뉴시스",
+          "date": "2026.11.23"
+        },
+        {
+          "title": "\"또 그 종목이네\"…코스닥 보고서 늘어도 소외기업 수두룩",
+          "link": "https://n.news.naver.com/mnews/article/648/0000052814",
+          "source": "비즈워치",
+          "date": "2026.11.20"
         }
       ],
       "sector": "건설",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_kind": "sector"
     },
     {
       "date": "20261127",
@@ -32,11 +46,11 @@
       "close_price": 6210.0,
       "trading_volume": 951461,
       "trading_value": 5908572810,
-      "rise_reason": "건설주 3종목 동반 상승",
+      "rise_reason": "데이터센터 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "스마트홈(홈네트워크)",
+      "theme_tag": "데이터센터",
       "news": [
         {
           "title": "두산 EFC 선매입…GS건설 PF 출구 가시화",
@@ -53,10 +67,7 @@
       ],
       "sector": "건설",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "스마트홈(홈네트워크) 테마 강세",
-      "reason_kind": "sector",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20261102",
@@ -68,7 +79,7 @@
       "reason_confidence": "mid",
       "reason_source": "llm",
       "reason_status": "filled",
-      "theme_tag": "스마트홈(홈네트워크)",
+      "theme_tag": "데이터센터",
       "news": [
         {
           "title": "자이에스앤디, 6조 일감에도 더딘 수익성 회복…'HS 부진'",
@@ -593,7 +604,7 @@
     "count_20": 2,
     "count_limit": 0,
     "count_recent": 3,
-    "avg_rate": 15.33
+    "avg_rate": 15.42
   },
-  "built_at": "2026-11-30T16:26:48"
+  "built_at": "2026-12-01T04:50:42"
 }
