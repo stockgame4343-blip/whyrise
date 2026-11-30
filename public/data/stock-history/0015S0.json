@@ -9,10 +9,10 @@
       "close_price": 6660.0,
       "trading_volume": 105743,
       "trading_value": 704248380,
-      "rise_reason": "로봇/자동화",
-      "reason_confidence": "mid",
-      "reason_source": "news",
-      "reason_status": "filled",
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "",
       "news": [
         {
@@ -30,7 +30,10 @@
       ],
       "sector": "",
       "is_52w_high": null,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "로봇/자동화",
+      "reason_source_previous": "news",
+      "reason_kind": "none"
     },
     {
       "date": "20260915",
@@ -474,5 +477,5 @@
     "count_recent": 1,
     "avg_rate": 13.92
   },
-  "built_at": "2026-12-01T04:50:43"
+  "built_at": "2026-12-01T07:59:17"
 }

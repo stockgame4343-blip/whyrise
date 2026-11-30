@@ -9,9 +9,9 @@
       "close_price": 34500.0,
       "trading_volume": 229642,
       "trading_value": 7922649000,
-      "rise_reason": "시장 관심 증가",
+      "rise_reason": "조선주 4종목 동반 상승",
       "reason_confidence": "low",
-      "reason_source": "estimated",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "조선기자재",
       "news": [
@@ -30,7 +30,10 @@
       ],
       "sector": "조선",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "시장 관심 증가",
+      "reason_source_previous": "estimated",
+      "reason_kind": "sector"
     },
     {
       "date": "20261110",
@@ -725,5 +728,5 @@
     "count_recent": 3,
     "avg_rate": 13.68
   },
-  "built_at": "2026-12-01T04:50:41"
+  "built_at": "2026-12-01T07:59:17"
 }

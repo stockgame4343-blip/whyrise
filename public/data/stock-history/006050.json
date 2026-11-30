@@ -9,9 +9,9 @@
       "close_price": 2650.0,
       "trading_volume": 127834,
       "trading_value": 338760100,
-      "rise_reason": "상장 이슈",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
+      "rise_reason": "철도 테마 3종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "철도",
       "news": [
@@ -55,7 +55,10 @@
       "sector": "건축제품",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "상장 이슈",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "theme"
     },
     {
       "date": "20261022",
@@ -167,5 +170,5 @@
     "count_recent": 1,
     "avg_rate": 18.62
   },
-  "built_at": "2026-12-01T04:50:44"
+  "built_at": "2026-12-01T07:59:17"
 }

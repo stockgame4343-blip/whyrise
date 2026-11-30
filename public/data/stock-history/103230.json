@@ -9,9 +9,9 @@
       "close_price": 1791.0,
       "trading_volume": 190523,
       "trading_value": 341226693,
-      "rise_reason": "상장 이슈",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
+      "rise_reason": "조선주 3종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "원자력발전소 해체",
       "news": [
@@ -85,7 +85,10 @@
       "sector": "조선",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "상장 이슈",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "sector"
     },
     {
       "date": "20260805",
@@ -181,5 +184,5 @@
     "count_recent": 1,
     "avg_rate": 19.98
   },
-  "built_at": "2026-12-01T04:50:44"
+  "built_at": "2026-12-01T07:59:17"
 }

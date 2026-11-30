@@ -9,10 +9,10 @@
       "close_price": 2340.0,
       "trading_volume": 61356,
       "trading_value": 143573040,
-      "rise_reason": "거래량 급증",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
-      "reason_status": "filled",
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "탈 플라스틱(친환경/생분해성 등)",
       "news": [
         {
@@ -85,7 +85,10 @@
       "sector": "포장재",
       "is_52w_high": null,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "거래량 급증",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "none"
     },
     {
       "date": "20260413",
@@ -462,5 +465,5 @@
     "count_recent": 1,
     "avg_rate": 19.97
   },
-  "built_at": "2026-12-01T04:50:44"
+  "built_at": "2026-12-01T07:59:17"
 }

@@ -9,9 +9,9 @@
       "close_price": 703.0,
       "trading_volume": 292853,
       "trading_value": 205875659,
-      "rise_reason": "테마 관련 뉴스",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
+      "rise_reason": "자동차·부품주 4종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "자동차부품",
       "news": [
@@ -26,6 +26,18 @@
           "link": "https://n.news.naver.com/mnews/article/366/0001208146",
           "source": "조선비즈",
           "date": "2026.11.30"
+        },
+        {
+          "title": "시총 100억 회사가 '상한가 13번' 찍더니…논란 폭발한 이유",
+          "link": "https://n.news.naver.com/mnews/article/015/0005360048",
+          "source": "한국경제",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "[서울데이터랩]코스피, 장 초반 5054.51로 급등…외국인 순매수에 반도...",
+          "link": "https://n.news.naver.com/mnews/article/081/0003704343",
+          "source": "서울신문",
+          "date": "2026-11-30"
         },
         {
           "title": "[오늘의증시] '20조 증안펀드'에 삼전닉스 날았다…코스피 5200선 돌파",
@@ -91,7 +103,10 @@
       "sector": "자동차부품",
       "is_52w_high": null,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "테마 관련 뉴스",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "sector"
     },
     {
       "date": "20261124",
@@ -145,5 +160,5 @@
     "count_recent": 2,
     "avg_rate": 17.26
   },
-  "built_at": "2026-12-01T04:50:42"
+  "built_at": "2026-12-01T07:59:17"
 }

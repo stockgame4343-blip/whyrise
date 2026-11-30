@@ -9,9 +9,9 @@
       "close_price": 2530.0,
       "trading_volume": 1823824,
       "trading_value": 4614274720,
-      "rise_reason": "남북/통일",
-      "reason_confidence": "mid",
-      "reason_source": "news",
+      "rise_reason": "철도 테마 3종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "철도",
       "news": [
@@ -24,7 +24,10 @@
       ],
       "sector": "도로와철도운송",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "남북/통일",
+      "reason_source_previous": "news",
+      "reason_kind": "theme"
     },
     {
       "date": "20260901",
@@ -388,5 +391,5 @@
     "count_recent": 1,
     "avg_rate": 12.64
   },
-  "built_at": "2026-12-01T04:50:42"
+  "built_at": "2026-12-01T07:59:17"
 }

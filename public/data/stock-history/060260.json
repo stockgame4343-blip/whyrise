@@ -9,10 +9,10 @@
       "close_price": 673.0,
       "trading_volume": 928367,
       "trading_value": 624790991,
-      "rise_reason": "상장 이슈",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
-      "reason_status": "filled",
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "수자원(양적/질적 개선)",
       "news": [
         {
@@ -49,7 +49,10 @@
       "sector": "건축제품",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "상장 이슈",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "none"
     },
     {
       "date": "20261016",
@@ -387,5 +390,5 @@
     "count_recent": 1,
     "avg_rate": 16.04
   },
-  "built_at": "2026-12-01T04:50:44"
+  "built_at": "2026-12-01T07:59:17"
 }

@@ -9,9 +9,9 @@
       "close_price": 41350.0,
       "trading_volume": 264557,
       "trading_value": 10939431950,
-      "rise_reason": "로봇/자동화",
-      "reason_confidence": "mid",
-      "reason_source": "news",
+      "rise_reason": "기계 업종 8종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "전후 재건(우크라/중동 전쟁 등)",
       "news": [
@@ -24,7 +24,10 @@
       ],
       "sector": "기계",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "로봇/자동화",
+      "reason_source_previous": "news",
+      "reason_kind": "sector"
     },
     {
       "date": "20261119",
@@ -558,5 +561,5 @@
     "count_recent": 3,
     "avg_rate": 16.39
   },
-  "built_at": "2026-12-01T04:50:41"
+  "built_at": "2026-12-01T07:59:17"
 }

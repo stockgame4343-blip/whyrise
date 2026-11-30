@@ -9,9 +9,9 @@
       "close_price": 18880.0,
       "trading_volume": 799078,
       "trading_value": 15086592640,
-      "rise_reason": "상장 이슈",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
+      "rise_reason": "전기제품 업종 3종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "고체산화물 연료전지(SOFC)",
       "news": [
@@ -43,7 +43,10 @@
       "sector": "전기제품",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "상장 이슈",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "sector"
     },
     {
       "date": "20260915",
@@ -765,5 +768,5 @@
     "count_recent": 1,
     "avg_rate": 15.68
   },
-  "built_at": "2026-12-01T04:50:42"
+  "built_at": "2026-12-01T07:59:17"
 }
