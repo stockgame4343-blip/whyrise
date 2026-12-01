@@ -4,16 +4,53 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261201",
+      "change_rate": 13.13,
+      "close_price": 6030.0,
+      "trading_volume": 52873,
+      "trading_value": 318824190,
+      "rise_reason": "자동차·부품주 3종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "stockrise",
+      "reason_status": "filled",
+      "theme_tag": "보안주(정보)",
+      "news": [
+        {
+          "title": "아우토크립트, 3년 연속 'AutoHack 2026' 대회 후원",
+          "link": "https://n.news.naver.com/mnews/article/008/0005445184",
+          "source": "머니투데이",
+          "date": "2026.11.23"
+        },
+        {
+          "title": "잇달은 해킹이 영향?...정보보호 상장사 32곳 3분기 매출합 20%↑",
+          "link": "https://n.news.naver.com/mnews/article/092/0002446757",
+          "source": "지디넷코리아",
+          "date": "2026.11.24"
+        },
+        {
+          "title": "자동차도 해킹 시대…“차량부터 피지컬 AI까지 보안 시장 선도”",
+          "link": "https://n.news.naver.com/mnews/article/018/0006414824",
+          "source": "이데일리",
+          "date": "2026.11.24"
+        }
+      ],
+      "sector": "자동차부품",
+      "is_52w_high": false,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_kind": "sector"
+    },
+    {
       "date": "20261127",
       "change_rate": 10.05,
       "close_price": 5090.0,
       "trading_volume": 27033,
       "trading_value": 137597970,
-      "rise_reason": "자동차·부품주 4종목 동반 상승",
+      "rise_reason": "보안주(정보) 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "자율주행차",
+      "theme_tag": "보안주(정보)",
       "news": [
         {
           "title": "잇달은 해킹이 영향?...정보보호 상장사 32곳 3분기 매출합 20%↑",
@@ -36,10 +73,7 @@
       ],
       "sector": "자동차부품",
       "is_52w_high": false,
-      "source": "estimated",
-      "reason_previous": "자율주행차 테마 강세",
-      "reason_kind": "sector",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20260911",
@@ -667,12 +701,12 @@
     }
   ],
   "stats": {
-    "count_10": 15,
+    "count_10": 16,
     "count_15": 4,
     "count_20": 1,
     "count_limit": 0,
-    "count_recent": 1,
-    "avg_rate": 14.28
+    "count_recent": 2,
+    "avg_rate": 14.21
   },
-  "built_at": "2026-12-01T07:59:17"
+  "built_at": "2026-12-01T16:35:17"
 }

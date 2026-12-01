@@ -4,6 +4,48 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261201",
+      "change_rate": 21.98,
+      "close_price": 28300.0,
+      "trading_volume": 6475523,
+      "trading_value": 183257300900,
+      "rise_reason": "연쇄 해킹에 보안주 강세",
+      "reason_confidence": "high",
+      "reason_source": "stockrise",
+      "reason_status": "filled",
+      "theme_tag": "양자암호/양자컴퓨팅",
+      "news": [
+        {
+          "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종...",
+          "link": "https://n.news.naver.com/mnews/article/421/0009318473",
+          "source": "뉴스1",
+          "date": "2026.11.30"
+        },
+        {
+          "title": "[특징주] 잇따르는 국내 연쇄 해킹 사태에 보안株 강세",
+          "link": "https://n.news.naver.com/mnews/article/366/0001208423",
+          "source": "조선비즈",
+          "date": "2026.12.01"
+        },
+        {
+          "title": "잇달은 해킹이 영향?...정보보호 상장사 32곳 3분기 매출합 20%↑",
+          "link": "https://n.news.naver.com/mnews/article/092/0002446757",
+          "source": "지디넷코리아",
+          "date": "2026.11.24"
+        },
+        {
+          "title": "[오늘의증시] '코스피, 불안 끝났나' 4거래일 연속 상승...연료전지·보...",
+          "link": "https://n.news.naver.com/mnews/article/243/0000106557",
+          "source": "이코노미스트",
+          "date": "2026-12-01"
+        }
+      ],
+      "sector": "통신장비",
+      "is_52w_high": false,
+      "source": "stockrise",
+      "reason_origin": "toss"
+    },
+    {
       "date": "20261130",
       "change_rate": 29.83,
       "close_price": 23200.0,
@@ -11,7 +53,7 @@
       "trading_value": 33052483200,
       "rise_reason": "EU 양자내성암호 의무화 추진",
       "reason_confidence": "high",
-      "reason_source": "llm",
+      "reason_source": "stockrise",
       "reason_status": "filled",
       "theme_tag": "양자암호/양자컴퓨팅",
       "news": [
@@ -22,16 +64,16 @@
           "date": "2026.11.30"
         },
         {
-          "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종...",
-          "link": "https://n.news.naver.com/mnews/article/421/0009318473",
-          "source": "뉴스1",
-          "date": "2026-11-30"
-        },
-        {
           "title": "잇달은 해킹이 영향?...정보보호 상장사 32곳 3분기 매출합 20%↑",
           "link": "https://n.news.naver.com/mnews/article/092/0002446757",
           "source": "지디넷코리아",
           "date": "2026.11.24"
+        },
+        {
+          "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종...",
+          "link": "https://n.news.naver.com/mnews/article/421/0009318473",
+          "source": "뉴스1",
+          "date": "2026-11-30"
         },
         {
           "title": "[서울데이터랩] 코스닥, 장 초반 720선 중반 강세…로봇·2차전지 오르...",
@@ -44,18 +86,13 @@
       "is_52w_high": false,
       "source": "stockrise",
       "reason_origin": "news",
+      "reason_kind": "move",
       "reason_evidence": [
         {
           "title": "EU 양자내성암호 의무화 추진에…아이씨티케이 '上' [종목+]",
           "link": "https://n.news.naver.com/mnews/article/015/0005359757",
           "source": "한국경제",
           "date": "2026.11.30"
-        },
-        {
-          "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종...",
-          "link": "https://n.news.naver.com/mnews/article/421/0009318473",
-          "source": "뉴스1",
-          "date": "2026-11-30"
         }
       ]
     },
@@ -1310,12 +1347,12 @@
     }
   ],
   "stats": {
-    "count_10": 19,
-    "count_15": 11,
-    "count_20": 4,
+    "count_10": 20,
+    "count_15": 12,
+    "count_20": 5,
     "count_limit": 2,
-    "count_recent": 1,
-    "avg_rate": 17.12
+    "count_recent": 2,
+    "avg_rate": 17.37
   },
-  "built_at": "2026-12-01T04:51:05"
+  "built_at": "2026-12-01T16:35:16"
 }
