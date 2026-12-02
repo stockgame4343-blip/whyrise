@@ -4,14 +4,88 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261202",
+      "change_rate": 14.52,
+      "close_price": 15300.0,
+      "trading_volume": 3300970,
+      "trading_value": 50504841000,
+      "rise_reason": "280억 규모 데이터센터 인프라 칩 개발 수주",
+      "reason_confidence": "mid",
+      "reason_source": "llm",
+      "reason_status": "filled",
+      "theme_tag": "시스템반도체",
+      "news": [
+        {
+          "title": "세미파이브, 280억 규모 데이터센터 '인프라 칩' 개발 수주",
+          "link": "https://n.news.naver.com/mnews/article/008/0005449029",
+          "source": "머니투데이",
+          "date": "2026.12.01"
+        },
+        {
+          "title": "[반도체 라이징 스타]〈9〉서울대 SIPC, 팹리스 설계부터 시제품 지원...",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491165",
+          "source": "전자신문",
+          "date": "2026.11.30"
+        },
+        {
+          "title": "美 3대지수 급등에 국내 증시도 ‘훈풍’…삼전닉스 장중 3~4%대 ‘쑥...",
+          "link": "https://n.news.naver.com/mnews/article/009/0005772010",
+          "source": "매일경제",
+          "date": "2026.12.02"
+        },
+        {
+          "title": "기업공시 [12월 1일]",
+          "link": "https://n.news.naver.com/mnews/article/011/0004688158",
+          "source": "서울경제",
+          "date": "2026.12.01"
+        },
+        {
+          "title": "국내 반도체 석학들 “韓 메모리, 수성 골든타임 1~2년 남았다”",
+          "link": "https://n.news.naver.com/mnews/article/009/0005771226",
+          "source": "매일경제",
+          "date": "2026.11.30"
+        },
+        {
+          "title": "예탁결제원, 12월 3억7614만주 의무보유등록 해제…상장사 65곳 대상",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491205",
+          "source": "전자신문",
+          "date": "2026.11.30"
+        },
+        {
+          "title": "팹리스산업협회, 'AI' 품고 새 출발…제4회 팹리스인의 날 개최",
+          "link": "https://n.news.naver.com/mnews/article/030/0003489877",
+          "source": "전자신문",
+          "date": "2026.11.25"
+        },
+        {
+          "title": "반도체 호황 올라탄 디자인하우스 3분기 실적 '훨훨'",
+          "link": "https://n.news.naver.com/mnews/article/014/0005609142",
+          "source": "파이낸셜뉴스",
+          "date": "2026.11.24"
+        }
+      ],
+      "sector": "반도체와반도체장비",
+      "is_52w_high": null,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_evidence": [
+        {
+          "title": "세미파이브, 280억 규모 데이터센터 '인프라 칩' 개발 수주",
+          "link": "https://n.news.naver.com/mnews/article/008/0005449029",
+          "source": "머니투데이",
+          "date": "2026.12.01"
+        }
+      ]
+    },
+    {
       "date": "20261127",
       "change_rate": 10.15,
       "close_price": 11720.0,
       "trading_volume": 428208,
       "trading_value": 5018597760,
-      "rise_reason": "시스템반도체 테마 7종목 동반 상승",
+      "rise_reason": "시스템반도체 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
       "theme_tag": "시스템반도체",
       "news": [
@@ -48,10 +122,7 @@
       ],
       "sector": "반도체와반도체장비",
       "is_52w_high": null,
-      "source": "estimated",
-      "reason_previous": "시장 관심 증가",
-      "reason_kind": "theme",
-      "reason_source_previous": "estimated"
+      "source": "estimated"
     },
     {
       "date": "20261117",
@@ -76,24 +147,6 @@
           "link": "https://n.news.naver.com/mnews/article/015/0005354876",
           "source": "한국경제",
           "date": "2026-11-17"
-        },
-        {
-          "title": "'일감 쌓인' 삼성 DSP, 3분기 매출 40%↑…인력 확보 박차",
-          "link": "https://n.news.naver.com/mnews/article/030/0003487742",
-          "source": "전자신문",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "\"장초반 사던 연기금 던진다\"...믿었던 반도체마저 '파란불'",
-          "link": "https://n.news.naver.com/mnews/article/008/0005443476",
-          "source": "머니투데이",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "세미파이브, 3분기 신규 수주 1784억원 '역대 최대'…전년比 437%↑",
-          "link": "https://n.news.naver.com/mnews/article/031/0001074977",
-          "source": "아이뉴스24",
-          "date": "2026-11-13"
         }
       ],
       "sector": "반도체와반도체장비",
@@ -1037,12 +1090,12 @@
     }
   ],
   "stats": {
-    "count_10": 19,
+    "count_10": 20,
     "count_15": 8,
     "count_20": 3,
     "count_limit": 0,
-    "count_recent": 2,
-    "avg_rate": 15.61
+    "count_recent": 3,
+    "avg_rate": 15.56
   },
-  "built_at": "2026-12-01T16:35:16"
+  "built_at": "2026-12-02T12:38:34"
 }

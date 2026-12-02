@@ -4,30 +4,49 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261202",
+      "change_rate": 10.18,
+      "close_price": 9960.0,
+      "trading_volume": 2226694,
+      "trading_value": 22177872240,
+      "rise_reason": "내년 영업익 60% 성장 전망",
+      "reason_confidence": "mid",
+      "reason_source": "llm",
+      "reason_status": "filled",
+      "theme_tag": "2026 하반기 신규상장",
+      "news": [
+        {
+          "title": "매드업, AI로 광고업 판 바꾼다…내년 영업익 60% 성장 전망",
+          "link": "https://n.news.naver.com/mnews/article/014/0005612840",
+          "source": "파이낸셜뉴스",
+          "date": "2026.12.02"
+        }
+      ],
+      "sector": "광고",
+      "is_52w_high": null,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_evidence": [
+        {
+          "title": "매드업, AI로 광고업 판 바꾼다…내년 영업익 60% 성장 전망",
+          "link": "https://n.news.naver.com/mnews/article/014/0005612840",
+          "source": "파이낸셜뉴스",
+          "date": "2026.12.02"
+        }
+      ]
+    },
+    {
       "date": "20261117",
       "change_rate": 14.49,
       "close_price": 7350.0,
       "trading_volume": 9240620,
       "trading_value": 67918557000,
-      "rise_reason": "시장 관심 증가",
+      "rise_reason": "2026 하반기 신규상장 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "estimated",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "지능형로봇/인공지능(AI)",
-      "news": [
-        {
-          "title": "매드업, 순익 68억인데 현금흐름 2.6억…운전자본 압박 우려도",
-          "link": "https://n.news.naver.com/mnews/article/293/0000093226",
-          "source": "블로터",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "AI로 수익성 높이는 광고업계…매드업 상한가·와이즈버즈 최대 실적",
-          "link": "https://n.news.naver.com/mnews/article/018/0006409549",
-          "source": "이데일리",
-          "date": "2026-11-13"
-        }
-      ],
+      "theme_tag": "2026 하반기 신규상장",
+      "news": [],
       "sector": "광고",
       "is_52w_high": null,
       "source": "estimated"
@@ -42,7 +61,7 @@
       "reason_confidence": "low",
       "reason_source": "news_extract",
       "reason_status": "filled",
-      "theme_tag": "지능형로봇/인공지능(AI)",
+      "theme_tag": "2026 하반기 신규상장",
       "news": [
         {
           "title": "매드업, 순익 68억인데 현금흐름 2.6억…운전자본 압박 우려도",
@@ -643,12 +662,12 @@
     }
   ],
   "stats": {
-    "count_10": 11,
+    "count_10": 12,
     "count_15": 5,
     "count_20": 4,
     "count_limit": 1,
-    "count_recent": 2,
-    "avg_rate": 17.98
+    "count_recent": 3,
+    "avg_rate": 17.33
   },
-  "built_at": "2026-12-01T16:35:16"
+  "built_at": "2026-12-02T12:38:34"
 }
