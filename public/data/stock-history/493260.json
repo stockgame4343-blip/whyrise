@@ -9,9 +9,9 @@
       "close_price": 9300.0,
       "trading_volume": 2132777,
       "trading_value": 19834826100,
-      "rise_reason": "증설 발표",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
+      "rise_reason": "방산주 3종목 동반 상승",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "2026 하반기 신규상장",
       "news": [
@@ -79,7 +79,10 @@
       "sector": "우주항공과국방",
       "is_52w_high": null,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "증설 발표",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "sector"
     }
   ],
   "stats": {
@@ -90,5 +93,5 @@
     "count_recent": 1,
     "avg_rate": 10.06
   },
-  "built_at": "2026-12-02T18:11:24"
+  "built_at": "2026-12-02T18:21:06"
 }

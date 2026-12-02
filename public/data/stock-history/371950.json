@@ -9,10 +9,10 @@
       "close_price": 3755.0,
       "trading_volume": 228657,
       "trading_value": 858607035,
-      "rise_reason": "인수 관련 뉴스",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
-      "reason_status": "filled",
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "OLED(유기 발광 다이오드)",
       "news": [
         {
@@ -79,7 +79,10 @@
       "sector": "디스플레이장비및부품",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "인수 관련 뉴스",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "none"
     },
     {
       "date": "20261123",
@@ -599,5 +602,5 @@
     "count_recent": 2,
     "avg_rate": 17.13
   },
-  "built_at": "2026-12-02T18:11:24"
+  "built_at": "2026-12-02T18:21:06"
 }
