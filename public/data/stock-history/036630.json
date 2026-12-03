@@ -4,6 +4,33 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261203",
+      "change_rate": 10.34,
+      "close_price": 9500.0,
+      "trading_volume": 8637,
+      "trading_value": 82051500,
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
+      "theme_tag": "마이데이터",
+      "news": [
+        {
+          "title": "세종디엑스, AI 서비스 ‘학교봄’ 적용 선도학교 10곳 모집",
+          "link": "https://n.news.naver.com/mnews/article/092/0002447006",
+          "source": "지디넷코리아",
+          "date": "2026.11.26"
+        }
+      ],
+      "sector": "다각화된통신서비스",
+      "is_52w_high": false,
+      "source": "stockrise",
+      "reason_origin": "fallback",
+      "reason_previous": "거래량 증가",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "none"
+    },
+    {
       "date": "20261126",
       "change_rate": 10.34,
       "close_price": 9600.0,
@@ -26,8 +53,8 @@
       "is_52w_high": false,
       "source": "estimated",
       "reason_previous": "AI/반도체 테마",
-      "reason_source_previous": "news",
-      "reason_kind": "none"
+      "reason_kind": "none",
+      "reason_source_previous": "news"
     },
     {
       "date": "20260909",
@@ -665,12 +692,12 @@
     }
   ],
   "stats": {
-    "count_10": 8,
+    "count_10": 9,
     "count_15": 3,
     "count_20": 1,
     "count_limit": 1,
-    "count_recent": 1,
-    "avg_rate": 14.97
+    "count_recent": 2,
+    "avg_rate": 14.46
   },
-  "built_at": "2026-11-30T13:14:56"
+  "built_at": "2026-12-03T16:46:40"
 }

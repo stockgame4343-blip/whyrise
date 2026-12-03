@@ -4,16 +4,84 @@
   "market": "KOSDAQ",
   "events": [
     {
+      "date": "20261203",
+      "change_rate": 25.76,
+      "close_price": 2880.0,
+      "trading_volume": 2033448,
+      "trading_value": 5856330240,
+      "rise_reason": "진단키트 기술이전",
+      "reason_confidence": "high",
+      "reason_source": "llm",
+      "reason_status": "filled",
+      "theme_tag": "의료AI",
+      "news": [
+        {
+          "title": "랩지노믹스, 진단키트 기술이전…유럽 본격 진출",
+          "link": "https://n.news.naver.com/mnews/article/003/0014360416",
+          "source": "뉴시스",
+          "date": "2026.12.03"
+        },
+        {
+          "title": "랩지노믹스, 코스닥 관리종목 해제…\"수익성 집중\"",
+          "link": "https://n.news.naver.com/mnews/article/003/0014354823",
+          "source": "뉴시스",
+          "date": "2026.12.01"
+        },
+        {
+          "title": "스틱인베스트먼트, ESG 평가 3년 연속 최상위",
+          "link": "https://n.news.naver.com/mnews/article/016/0002729400",
+          "source": "헤럴드경제",
+          "date": "2026.11.27"
+        },
+        {
+          "title": "스틱얼터너티브, 수서역 초역세권 ‘로즈데일빌딩’ 2700억원에 품었다",
+          "link": "https://n.news.naver.com/mnews/article/016/0002729237",
+          "source": "헤럴드경제",
+          "date": "2026.11.27"
+        },
+        {
+          "title": "스틱인베스트먼트, ESG 평가 ‘A등급’…3년 연속 최상위",
+          "link": "https://n.news.naver.com/mnews/article/016/0002728568",
+          "source": "헤럴드경제",
+          "date": "2026.11.26"
+        },
+        {
+          "title": "‘1兆 실탄’ 장전한 스틱…국민성장펀드 결성 마무리",
+          "link": "https://n.news.naver.com/mnews/article/016/0002732256",
+          "source": "헤럴드경제",
+          "date": "2026-12-03"
+        }
+      ],
+      "sector": "생명과학도구및서비스",
+      "is_52w_high": null,
+      "source": "stockrise",
+      "reason_origin": "news",
+      "reason_evidence": [
+        {
+          "title": "랩지노믹스, 진단키트 기술이전…유럽 본격 진출",
+          "link": "https://n.news.naver.com/mnews/article/003/0014360416",
+          "source": "뉴시스",
+          "date": "2026.12.03"
+        },
+        {
+          "title": "랩지노믹스, 코스닥 관리종목 해제…\"수익성 집중\"",
+          "link": "https://n.news.naver.com/mnews/article/003/0014354823",
+          "source": "뉴시스",
+          "date": "2026.12.01"
+        }
+      ]
+    },
+    {
       "date": "20261127",
       "change_rate": 10.37,
       "close_price": 2140.0,
       "trading_volume": 57613,
       "trading_value": 123291820,
-      "rise_reason": "생명과학도구및서비스 업종 8종목 동반 상승",
+      "rise_reason": "의료AI 테마 강세",
       "reason_confidence": "low",
-      "reason_source": "news_extract",
+      "reason_source": "theme",
       "reason_status": "filled",
-      "theme_tag": "코로나19(진단키트)",
+      "theme_tag": "의료AI",
       "news": [
         {
           "title": "스틱인베스트먼트, ESG 평가 3년 연속 최상위",
@@ -36,10 +104,7 @@
       ],
       "sector": "생명과학도구및서비스",
       "is_52w_high": null,
-      "source": "estimated",
-      "reason_previous": "코로나19(진단키트) 테마 강세",
-      "reason_kind": "sector",
-      "reason_source_previous": "theme"
+      "source": "estimated"
     },
     {
       "date": "20260923",
@@ -574,12 +639,12 @@
     }
   ],
   "stats": {
-    "count_10": 9,
-    "count_15": 6,
-    "count_20": 2,
+    "count_10": 10,
+    "count_15": 7,
+    "count_20": 3,
     "count_limit": 2,
-    "count_recent": 1,
-    "avg_rate": 18.11
+    "count_recent": 2,
+    "avg_rate": 18.87
   },
-  "built_at": "2026-12-02T18:11:25"
+  "built_at": "2026-12-03T16:46:40"
 }
