@@ -9,10 +9,10 @@
       "close_price": 3060.0,
       "trading_volume": 2533665,
       "trading_value": 7753014900,
-      "rise_reason": "FDA 관련 뉴스",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
-      "reason_status": "filled",
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "제약업체",
       "news": [
         {
@@ -25,7 +25,10 @@
       "sector": "제약",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "FDA 관련 뉴스",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "none"
     },
     {
       "date": "20260819",
@@ -585,5 +588,5 @@
     "count_recent": 1,
     "avg_rate": 17.5
   },
-  "built_at": "2026-12-03T17:15:32"
+  "built_at": "2026-12-03T21:04:05"
 }

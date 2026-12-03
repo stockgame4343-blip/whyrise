@@ -9,12 +9,30 @@
       "close_price": 69400.0,
       "trading_volume": 757801,
       "trading_value": 52591389400,
-      "rise_reason": "시장 관심 증가",
+      "rise_reason": "",
       "reason_confidence": "low",
-      "reason_source": "estimated",
-      "reason_status": "filled",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "",
       "news": [
+        {
+          "title": "증안펀드 기대·외국인 수급에 반등… 오늘밤 젠슨 황 청문회 '분수령...",
+          "link": "https://n.news.naver.com/mnews/article/215/0001274565",
+          "source": "한국경제TV",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "[이 시각 시황] AI 데이터센터발 전력·연료전지株 강세…조선·보험주...",
+          "link": "https://n.news.naver.com/mnews/article/374/0000546842",
+          "source": "SBS Biz",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AI 특수 기대 꺾이자…구리값 17% 급락",
+          "link": "https://n.news.naver.com/mnews/article/015/0005359959",
+          "source": "한국경제",
+          "date": "2026-11-30"
+        },
         {
           "title": "코스피, 한 달 만에 5500 탈환…젠슨 황 청문회에 '촉각'",
           "link": "https://n.news.naver.com/mnews/article/008/0005450519",
@@ -90,7 +108,10 @@
       ],
       "sector": "",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "시장 관심 증가",
+      "reason_source_previous": "estimated",
+      "reason_kind": "none"
     },
     {
       "date": "20261111",
@@ -655,5 +676,5 @@
     "count_recent": 3,
     "avg_rate": 13.35
   },
-  "built_at": "2026-12-03T17:15:31"
+  "built_at": "2026-12-03T21:04:05"
 }
