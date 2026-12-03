@@ -9,9 +9,9 @@
       "close_price": 2440.0,
       "trading_volume": 330551,
       "trading_value": 806544440,
-      "rise_reason": "유전자 치료제 테마 3종목 동반 상승",
+      "rise_reason": "생명과학도구및서비스 업종 3종목 동반 상승",
       "reason_confidence": "low",
-      "reason_source": "stockrise",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "유전자 치료제/분석",
       "news": [
@@ -49,8 +49,10 @@
       "sector": "생명과학도구및서비스",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "news",
-      "reason_kind": "theme"
+      "reason_origin": "rule",
+      "reason_previous": "자사주 매입",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "sector"
     },
     {
       "date": "20261124",
@@ -363,5 +365,5 @@
     "count_recent": 2,
     "avg_rate": 15.63
   },
-  "built_at": "2026-12-03T16:46:22"
+  "built_at": "2026-12-03T17:15:52"
 }

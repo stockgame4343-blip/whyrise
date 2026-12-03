@@ -9,10 +9,10 @@
       "close_price": 2635.0,
       "trading_volume": 1897377,
       "trading_value": 4999588395,
-      "rise_reason": "로봇 테마 3종목 동반 상승",
+      "rise_reason": "",
       "reason_confidence": "low",
-      "reason_source": "stockrise",
-      "reason_status": "filled",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "로봇(산업용/협동로봇 등)",
       "news": [
         {
@@ -25,8 +25,10 @@
       "sector": "교육서비스",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "news",
-      "reason_kind": "theme"
+      "reason_origin": "rule",
+      "reason_previous": "M&A 관련 뉴스",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "none"
     },
     {
       "date": "20261123",
@@ -1136,5 +1138,5 @@
     "count_recent": 4,
     "avg_rate": 18.17
   },
-  "built_at": "2026-12-03T16:46:22"
+  "built_at": "2026-12-03T17:15:52"
 }
