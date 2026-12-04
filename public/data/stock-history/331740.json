@@ -9,9 +9,9 @@
       "close_price": 6610.0,
       "trading_volume": 58867,
       "trading_value": 389110870,
-      "rise_reason": "가상자산/블록체인",
-      "reason_confidence": "mid",
-      "reason_source": "news",
+      "rise_reason": "관련 보도: 크라우드스트라이크에서 까지… 보안 투자, 반복 매출...",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "보안주(정보)",
       "news": [
@@ -42,7 +42,18 @@
       ],
       "sector": "자동차부품",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "가상자산/블록체인",
+      "reason_source_previous": "news",
+      "reason_kind": "related",
+      "reason_evidence": [
+        {
+          "title": "크라우드스트라이크에서 아우토크립트까지… “보안 투자, 반복 매출...",
+          "link": "https://n.news.naver.com/mnews/article/029/0003062640",
+          "source": "디지털타임스",
+          "date": "2026-12-03"
+        }
+      ]
     },
     {
       "date": "20261201",
@@ -773,5 +784,5 @@
     "count_recent": 3,
     "avg_rate": 14.27
   },
-  "built_at": "2026-12-04T16:40:33"
+  "built_at": "2026-12-04T20:32:54"
 }

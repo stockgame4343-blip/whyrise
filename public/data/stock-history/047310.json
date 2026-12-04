@@ -9,10 +9,10 @@
       "close_price": 3685.0,
       "trading_volume": 7828991,
       "trading_value": 28849831835,
-      "rise_reason": "초전도체 관련 뉴스",
-      "reason_confidence": "high",
-      "reason_source": "stockrise",
-      "reason_status": "filled",
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "초전도체",
       "news": [
         {
@@ -25,7 +25,10 @@
       "sector": "핸드셋",
       "is_52w_high": false,
       "source": "stockrise",
-      "reason_origin": "rule"
+      "reason_origin": "rule",
+      "reason_previous": "초전도체 관련 뉴스",
+      "reason_source_previous": "stockrise",
+      "reason_kind": "none"
     },
     {
       "date": "20260731",
@@ -131,5 +134,5 @@
     "count_recent": 1,
     "avg_rate": 18.34
   },
-  "built_at": "2026-12-04T16:40:33"
+  "built_at": "2026-12-04T20:32:54"
 }

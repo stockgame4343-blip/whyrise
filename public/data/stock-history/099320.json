@@ -9,10 +9,10 @@
       "close_price": 90100.0,
       "trading_volume": 134639,
       "trading_value": 12130973900,
-      "rise_reason": "방산",
-      "reason_confidence": "mid",
-      "reason_source": "news",
-      "reason_status": "filled",
+      "rise_reason": "",
+      "reason_confidence": "low",
+      "reason_source": "news_extract",
+      "reason_status": "missing",
       "theme_tag": "",
       "news": [
         {
@@ -30,7 +30,10 @@
       ],
       "sector": "",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "방산",
+      "reason_source_previous": "news",
+      "reason_kind": "none"
     },
     {
       "date": "20261127",
@@ -714,5 +717,5 @@
     "count_recent": 4,
     "avg_rate": 13.63
   },
-  "built_at": "2026-12-04T16:40:32"
+  "built_at": "2026-12-04T20:32:54"
 }

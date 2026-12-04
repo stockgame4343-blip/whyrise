@@ -9,15 +9,25 @@
       "close_price": 2900.0,
       "trading_volume": 825645,
       "trading_value": 2394370500,
-      "rise_reason": "보안주(정보) 테마 강세",
+      "rise_reason": "보안주 테마 11종목 동반 상승",
       "reason_confidence": "low",
-      "reason_source": "theme",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "보안주(정보)",
-      "news": [],
+      "news": [
+        {
+          "title": "보이스아이, 'SGA브이이(SGAVE)'로 사명 변경",
+          "link": "https://n.news.naver.com/mnews/article/092/0002447516",
+          "source": "지디넷코리아",
+          "date": "2026-11-30"
+        }
+      ],
       "sector": "소프트웨어",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "보안주(정보) 테마 강세",
+      "reason_source_previous": "theme",
+      "reason_kind": "theme"
     },
     {
       "date": "20261125",
@@ -874,5 +884,5 @@
     "count_recent": 2,
     "avg_rate": 21.95
   },
-  "built_at": "2026-12-04T16:40:33"
+  "built_at": "2026-12-04T20:32:54"
 }

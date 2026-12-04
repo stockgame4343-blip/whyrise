@@ -93,12 +93,24 @@
       "close_price": 6600.0,
       "trading_volume": 1642312,
       "trading_value": 10839259200,
-      "rise_reason": "AI/반도체 테마",
+      "rise_reason": "AI 시대 전자계약",
       "reason_confidence": "mid",
-      "reason_source": "news",
+      "reason_source": "news_extract",
       "reason_status": "filled",
       "theme_tag": "양자암호/양자컴퓨팅",
       "news": [
+        {
+          "title": "[디지털문서 AX 콘퍼런스 2026] 한국정보인증, AI 시대 전자계약 통제...",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491544",
+          "source": "전자신문",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "한국정보인증, 공동인증서용 ‘양자내성암호’ 솔루션 상용화",
+          "link": "https://n.news.naver.com/mnews/article/020/0003767470",
+          "source": "동아일보",
+          "date": "2026-12-04"
+        },
         {
           "title": "[특징주] 양자컴·보안주, 암호체계 우려에 상승했다 하락장에 혼조(...",
           "link": "https://n.news.naver.com/mnews/article/001/0016481468",
@@ -106,15 +118,15 @@
           "date": "2026-12-04"
         },
         {
+          "title": "[디지털문서 AX 콘퍼런스 2026] “디지털문서가 AX 핵심 인프라”…AI...",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491535",
+          "source": "전자신문",
+          "date": "2026-11-30"
+        },
+        {
           "title": "[마감시황]코스닥, 5.92% 급락한 711.39 마감…기관 매도에 로봇·반도...",
           "link": "https://n.news.naver.com/mnews/article/081/0003706153",
           "source": "서울신문",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "한국정보인증, 공동인증서용 ‘양자내성암호’ 솔루션 상용화",
-          "link": "https://n.news.naver.com/mnews/article/020/0003767470",
-          "source": "동아일보",
           "date": "2026-12-04"
         },
         {
@@ -144,7 +156,18 @@
       ],
       "sector": "IT서비스",
       "is_52w_high": false,
-      "source": "estimated"
+      "source": "estimated",
+      "reason_previous": "AI/반도체 테마",
+      "reason_source_previous": "news",
+      "reason_kind": "catalyst",
+      "reason_evidence": [
+        {
+          "title": "[디지털문서 AX 콘퍼런스 2026] 한국정보인증, AI 시대 전자계약 통제...",
+          "link": "https://n.news.naver.com/mnews/article/030/0003491544",
+          "source": "전자신문",
+          "date": "2026-11-30"
+        }
+      ]
     },
     {
       "date": "20260915",
@@ -306,5 +329,5 @@
     "count_recent": 2,
     "avg_rate": 14.38
   },
-  "built_at": "2026-12-04T16:40:32"
+  "built_at": "2026-12-04T20:32:54"
 }
